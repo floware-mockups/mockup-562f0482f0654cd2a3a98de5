@@ -1,0 +1,281 @@
+{
+  "title": "Prenotazione delle sale riunioni",
+  "description": "Gestione del calendario settimanale, delle richieste e degli spazi disponibili per l’ufficio comunale immaginario di Veladoro.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Prenotazioni e disponibilità delle sale nella settimana dal 16 al 20 giugno 2025.",
+      "metrics": [
+        {
+          "label": "Prenotazioni",
+          "value": "18"
+        },
+        {
+          "label": "Sale disponibili",
+          "value": "3"
+        },
+        {
+          "label": "In attesa",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "16/06/2025",
+          "09:00",
+          "Lume",
+          "Ufficio Vela",
+          "Confermata"
+        ],
+        [
+          "16/06/2025",
+          "11:00",
+          "Nube",
+          "Servizi Lumo",
+          "Confermata"
+        ],
+        [
+          "16/06/2025",
+          "14:00",
+          "Riva",
+          "Settore Mirto",
+          "In attesa"
+        ],
+        [
+          "17/06/2025",
+          "09:30",
+          "Lume",
+          "Archivio Nubi",
+          "Confermata"
+        ],
+        [
+          "17/06/2025",
+          "11:00",
+          "Pietra",
+          "Ufficio Lumo",
+          "Confermata"
+        ],
+        [
+          "18/06/2025",
+          "10:00",
+          "Nube",
+          "Settore Vela",
+          "In attesa"
+        ],
+        [
+          "18/06/2025",
+          "14:30",
+          "Riva",
+          "Servizi Mirto",
+          "Confermata"
+        ],
+        [
+          "19/06/2025",
+          "09:00",
+          "Pietra",
+          "Ufficio Nubi",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Richieste recenti da confermare o aggiornare per la settimana in corso.",
+      "metrics": [
+        {
+          "label": "Da esaminare",
+          "value": "4"
+        },
+        {
+          "label": "Confermate oggi",
+          "value": "3"
+        },
+        {
+          "label": "Respinte",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "16/06/2025",
+          "14:00",
+          "Riva",
+          "Settore Mirto",
+          "In attesa"
+        ],
+        [
+          "18/06/2025",
+          "10:00",
+          "Nube",
+          "Settore Vela",
+          "In attesa"
+        ],
+        [
+          "19/06/2025",
+          "13:00",
+          "Lume",
+          "Servizi Lumo",
+          "In attesa"
+        ],
+        [
+          "20/06/2025",
+          "09:00",
+          "Pietra",
+          "Archivio Nubi",
+          "In attesa"
+        ],
+        [
+          "16/06/2025",
+          "09:00",
+          "Lume",
+          "Ufficio Vela",
+          "Confermata"
+        ],
+        [
+          "17/06/2025",
+          "11:00",
+          "Pietra",
+          "Ufficio Lumo",
+          "Confermata"
+        ],
+        [
+          "18/06/2025",
+          "08:30",
+          "Riva",
+          "Ufficio Mirto",
+          "Respinta"
+        ],
+        [
+          "20/06/2025",
+          "14:00",
+          "Nube",
+          "Settore Lumo",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "sale-e-capacita",
+      "title": "Sale e capacità",
+      "description": "Elenco degli spazi prenotabili e delle loro dotazioni principali.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "5"
+        },
+        {
+          "label": "Capienza complessiva",
+          "value": "74"
+        },
+        {
+          "label": "Sale accessibili",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Capienza",
+        "Dotazione",
+        "Accessibilità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Lume",
+          "18",
+          "Schermo, tavolo riunioni",
+          "Sì",
+          "Disponibile"
+        ],
+        [
+          "Nube",
+          "12",
+          "Schermo, videoconferenza",
+          "Sì",
+          "Disponibile"
+        ],
+        [
+          "Riva",
+          "20",
+          "Tavolo modulare, lavagna",
+          "No",
+          "Disponibile"
+        ],
+        [
+          "Pietra",
+          "16",
+          "Schermo, lavagna",
+          "Sì",
+          "Disponibile"
+        ],
+        [
+          "Mirto",
+          "8",
+          "Tavolo riunioni",
+          "No",
+          "Disponibile"
+        ],
+        [
+          "Lume",
+          "18",
+          "Schermo, tavolo riunioni",
+          "Sì",
+          "Disponibile"
+        ],
+        [
+          "Nube",
+          "12",
+          "Schermo, videoconferenza",
+          "Sì",
+          "Disponibile"
+        ],
+        [
+          "Riva",
+          "20",
+          "Tavolo modulare, lavagna",
+          "No",
+          "Disponibile"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Capienza",
+        "Dotazione",
+        "Accessibilità",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
